@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SMART SAHAYAK - Free image tools. Compress, resize and convert images privately in your browser.">
+<meta name="theme-color" content="#2563eb">
+<title>SMART SAHAYAK – Free Online Image Tools</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="logo">S</span><span>SMART <b>SAHAYAK</b><small>Everyday Digital Assistant</small></span></a>
+<div class="head-actions"><select id="language" aria-label="Language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option></select><button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☾</button></div></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow" data-i18n="eyebrow">FREE ONLINE IMAGE TOOLS</span><h1 data-i18n="heroTitle">Your images. <em>Perfectly ready.</em></h1><p data-i18n="heroText">Compress, resize and convert images in seconds. Your files stay on your device.</p><a class="primary" href="#tools" data-i18n="explore">Explore image tools ↓</a></div><div class="hero-art"><div class="art-card art-one">JPG <b>↓ 80%</b></div><div class="art-card art-two">PNG <b>✓</b></div><div class="art-orb"></div><div class="art-caption">FAST · PRIVATE · FREE</div></div></section>
+<section class="trust"><div>🔒 <span data-i18n="private">Private browser processing</span></div><div>⚡ <span data-i18n="fast">Fast and simple</span></div><div>📱 <span data-i18n="responsive">Mobile friendly</span></div></section>
+<section id="tools" class="section"><div class="section-heading"><div><span class="eyebrow" data-i18n="toolkit">THE IMAGE TOOLKIT</span><h2 data-i18n="toolsTitle">10 useful tools, one place</h2></div><input id="search" class="search" placeholder="Search tools…" data-i18n-placeholder="search"></div><div id="toolGrid" class="tool-grid"></div></section>
+<section class="privacy"><div class="privacy-icon">🛡️</div><div><h3 data-i18n="privacyTitle">Your files stay yours</h3><p data-i18n="privacyText">Image processing happens locally in your browser. Files are not uploaded to our server by these tools. Avoid using public or shared devices for sensitive documents.</p></div></section>
+<section class="faq"><h2 data-i18n="faqTitle">Good to know</h2><details><summary data-i18n="faq1q">Can I make an image exactly 20KB?</summary><p data-i18n="faq1a">The compressor tries to get at or below your target. Some images cannot reach very small sizes without visible quality loss; dimensions may need to be reduced.</p></details><details><summary data-i18n="faq2q">Which formats are supported?</summary><p data-i18n="faq2a">JPEG, PNG and WebP depend on your browser. Some browsers do not support every output format.</p></details><details><summary data-i18n="faq3q">Are my files uploaded?</summary><p data-i18n="faq3a">No. The image tools use your browser's local processing capabilities.</p></details></section>
+</main>
+<footer><div class="brand footer-brand"><span class="logo">S</span><span>SMART <b>SAHAYAK</b><small>One place. Everyday solutions.</small></span></div><p>© <span id="year"></span> SMART SAHAYAK · <span data-i18n="footer">Free tools for everyone.</span></p><nav><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav></footer>
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-panel"><button id="closeModal" class="close" aria-label="Close">×</button><div id="toolContent"></div></div></div>
+<script src="app.js"></script>
+</body></html>
